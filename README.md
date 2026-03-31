@@ -55,17 +55,6 @@
 
 <div align="center">
 
-<a href="https://github.com/tjena007">
-  <img src="https://github-readme-stats-tjena007.vercel.app/api?username=tjena007&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="170"/>
-</a>
-<a href="https://github.com/tjena007">
-  <img src="https://github-readme-stats-tjena007.vercel.app/api/top-langs/?username=tjena007&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170"/>
-</a>
-
-</div>
-
-<div align="center">
-
 [![GitHub Streak](https://streak-stats.demolab.com?user=tjena007&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 </div>
