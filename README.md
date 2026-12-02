@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Hey+there!+I'm+Tanmay+Jena+%F0%9F%91%8B;Software+Engineer;Full-Stack+Developer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Hey+there!+I'm+Tanmay+Jena+%F0%9F%91%8B;Senior+Software+Engineer;Backend+%26+Distributed+Systems)](https://git.io/typing-svg)
 
 </div>
 
@@ -8,9 +8,10 @@
 
 ### About Me
 
-- Software Engineer with a Master's in Computer Science from Arizona State University
-- Building scalable full-stack web applications
-- Passionate about clean architecture and developer experience
+- Senior Software Engineer at OneOrigin, building platforms for ASU Learning Enterprise
+- Focused on backend and distributed systems: NestJS/TypeScript services on AWS (EKS, Lambda, Kinesis)
+- Master's in Computer Science from Arizona State University
+- Passionate about clean architecture, observability and developer experience
 - Open to collaborating on interesting open-source projects
 
 ---
@@ -29,6 +30,7 @@
 **Backend**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
 **Databases**
@@ -41,6 +43,7 @@
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 
 **Tools**
